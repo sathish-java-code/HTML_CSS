@@ -1,0 +1,213 @@
+@import url("https://fonts.googleapis.com/css2?family=Chiron+Sung+HK:ital,wght@0,200..900;1,200..900&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Momo+Signature&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  
+}
+
+body {
+  background-color: darkgray;
+  
+
+  
+}
+a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  padding: 10px 20px;
+  color: white;
+  background-color: rgba(77, 150, 146, 0.993);
+  height: 50px;
+}
+.logo {
+  font-size: 25px;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  color: rgb(137, 185, 25);
+  font-weight: bold;
+}
+.nav-link {
+  list-style-type: none;
+}
+.nav-link li {
+  display: inline;
+  padding: 0 10px;
+}
+.nav-link a:hover {
+  color: rgb(127, 209, 33);
+}
+.login-btn {
+  padding: 5px 15px;
+  background-color: rgb(151, 212, 36);
+  text-align: center;
+  border-radius: 20px;
+}
+button:hover {
+  background-color: blueviolet;
+}
+.content {
+  background-image: url("./images/axis.avif");
+  height: 400px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.content-list {
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  font-size: 40px;
+  text-transform: capitalize;
+}
+.content-list a {
+  background-color: rgb(230, 140, 22);
+  padding: 10px 30px;
+  color: black;
+}
+.card-content {
+  height: 400px;
+  width: 100%;
+  background-color: rgba(97, 189, 201, 0.397);
+  padding: 20px 20px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.card-content-para {
+  display: inline;
+  margin-top: 100px;
+}
+.card-content-para a {
+  background-color: red;
+  padding: 10px 20px;
+}
+
+.card-content-img img {
+  padding-top: 40px;
+  height: 300px;
+}
+
+.para {
+  text-align: justify;
+  margin: 20px;
+  width: 500px;
+}
+
+.card-content-1 {
+  height: 400px;
+  width: 100%;
+  padding: 10px 20px;
+  background-color: rgba(104, 151, 223, 0.397);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-content-para1 {
+  text-align: center;
+  margin-bottom: 25px;
+  
+  width: 500px;
+}
+.btn-readmore {
+  background-color:red;
+  padding: 10px 20px;
+  color: white;
+  margin-top: 10px;
+}
+.client-profile {
+  background-color: rgba(97, 189, 201, 0.397);
+  height: 300px;
+  width: 100%;
+  font-weight: bold;
+  font-size: 20px;
+  padding: 10px 20px;
+}
+.client-items {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  /* column-gap: 100px; */
+  row-gap: 10px;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-evenly;
+  /* padding: 20px;
+  margin: 20px; */
+}
+.articles{
+  /* background-color:rgba(9, 31, 31, 0.308) ;F
+  background-size: 70px; */
+  
+}
+.article-header{
+
+  padding: 10px 10px;
+}
+.article-img {
+  margin: 20px 20px;
+  display: flex;
+  justify-content: space-evenly;
+ 
+}
+.article-img a {
+  color: white;
+  font-size: 20px;
+}
+.icons {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.details {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: rgba(9, 31, 31, 0.308);
+  padding: 40px 10px;
+ color: white;
+}
+
+.contact-us-btn button {
+  background-color: rgb(202, 169, 20);
+  padding: 10px 25px;
+  text-align: center;
+  color: white;
+  border-radius: 10px;
+  /* margin-right: 100px; */
+  margin-bottom: 30px;
+}
+.footer {
+  height: 70px;
+  /* background-color: rgb(137, 166, 190); */
+  display: flex;
+  justify-content: space-between;
+  margin: 50px 20px;
+
+}
+.icons-1{
+ justify-content: space-between;
+ font-size: 40px;
+ gap: 25px;
+}
+
+ 
+
+ 
+
+.copyright{
+ 
+  
+}
